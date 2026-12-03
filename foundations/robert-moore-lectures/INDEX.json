@@ -1,9 +1,9 @@
 {
   "source": "Dr. Robert Moore Lectures",
   "description": "Complete lecture transcripts from Dr. Robert Moore on Jungian masculine psychology and archetypal theory",
-  "last_updated": "2026-11-12",
+  "last_updated": "2026-12-03",
   "version": "1.0",
-  "total_lectures": 14,
+  "total_lectures": 15,
   "series": [
     {
       "id": "kwml",
@@ -247,7 +247,7 @@
       "title": "Standalone Footage",
       "description": "Individual Robert Moore talks and recorded footage that are not part of a numbered lecture series",
       "folder": "transcripts",
-      "lecture_count": 1,
+      "lecture_count": 2,
       "lectures": [
         {
           "id": "standalone-footage-01",
@@ -281,6 +281,39 @@
             }
           ],
           "related_lectures": ["amp-02", "kwml-03"]
+        },
+        {
+          "id": "standalone-footage-02",
+          "title": "The Lover Within (Footage)",
+          "file": "transcripts/robert-moore-footage-lover-archetype.md",
+          "series": "standalone-footage",
+          "lecture_number": null,
+          "date_delivered": "unknown",
+          "duration_minutes": 32,
+          "topics": ["lover-archetype", "shadow-work"],
+          "archetypes": ["lover", "warrior"],
+          "key_concepts": ["lover line of development", "polyerotic", "delight", "appreciative consciousness", "empathy", "shadow lover", "histrionic personality", "numbness", "wound worship", "ultimate solvent"],
+          "key_quotes": [
+            {
+              "text": "It doesn't have any wiring for shame.",
+              "timestamp": "00:05:13",
+              "context": "The healthy Lover archetype and shame",
+              "topics": ["lover-archetype"]
+            },
+            {
+              "text": "The capacity to love at its deepest roots is the capacity to adore.",
+              "timestamp": "00:19:21",
+              "context": "The root of the capacity to love, before describing compulsive adoring",
+              "topics": ["lover-archetype"]
+            },
+            {
+              "text": "The warrior in you knows about fidelity. It's the only system in the psyche that knows about fidelity.",
+              "timestamp": "00:29:32",
+              "context": "The Lover needs the Warrior",
+              "topics": ["lover-archetype", "warrior-archetype"]
+            }
+          ],
+          "related_lectures": ["amp-04", "standalone-footage-01", "kwml-04"]
         }
       ]
     }
@@ -303,12 +336,12 @@
     },
     "lover-archetype": {
       "description": "The mature masculine energy of connection, passion, and appreciation",
-      "lectures": ["kwml-02", "kwml-04", "kwml-05", "kwml-07", "amp-04"],
+      "lectures": ["kwml-02", "kwml-04", "kwml-05", "kwml-07", "amp-04", "standalone-footage-02"],
       "key_concepts": ["connection", "passion", "sensuality", "shadow lover", "addicted lover", "impotent lover"]
     },
     "shadow-work": {
       "description": "Process of integrating unconscious and repressed archetypal energies",
-      "lectures": ["kwml-02", "kwml-03", "kwml-05", "kwml-07", "amp-01", "amp-02", "amp-04", "standalone-footage-01"],
+      "lectures": ["kwml-02", "kwml-03", "kwml-05", "kwml-07", "amp-01", "amp-02", "amp-04", "standalone-footage-01", "standalone-footage-02"],
       "key_concepts": ["shadow integration", "projection", "possession", "inflation", "deflation"]
     },
     "initiation": {
