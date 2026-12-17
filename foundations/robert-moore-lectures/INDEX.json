@@ -1,16 +1,16 @@
 {
   "source": "Dr. Robert Moore Lectures",
   "description": "Complete lecture transcripts from Dr. Robert Moore on Jungian masculine psychology and archetypal theory",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-17",
   "version": "1.0",
-  "total_lectures": 15,
+  "total_lectures": 16,
   "series": [
     {
       "id": "kwml",
       "title": "King, Warrior, Magician, Lover",
       "description": "Foundational lecture series on the four masculine archetypes",
       "folder": "transcripts",
-      "lecture_count": 9,
+      "lecture_count": 10,
       "lectures": [
         {
           "id": "kwml-01",
@@ -20,11 +20,29 @@
           "lecture_number": null,
           "date_delivered": "1987-02-20",
           "duration_minutes": 60,
-          "topics": ["initiation", "masculine-maturity", "king-archetype"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["ritual initiation", "masculinity crisis", "modern culture", "tyrant", "weakling", "ego-self axis"],
+          "topics": [
+            "initiation",
+            "masculine-maturity",
+            "king-archetype"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "ritual initiation",
+            "masculinity crisis",
+            "modern culture",
+            "tyrant",
+            "weakling",
+            "ego-self axis"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-02"]
+          "related_lectures": [
+            "kwml-02"
+          ]
         },
         {
           "id": "kwml-02",
@@ -34,11 +52,36 @@
           "lecture_number": 1,
           "date_delivered": "1988-03-14",
           "duration_minutes": 90,
-          "topics": ["king-archetype", "warrior-archetype", "magician-archetype", "lover-archetype", "archetypal-possession", "shadow-work"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["archetypal self", "ego-archetypal self axis", "quadrature", "individuation", "transcendent function", "creative tension", "inflation", "complexes", "shadow"],
+          "topics": [
+            "king-archetype",
+            "warrior-archetype",
+            "magician-archetype",
+            "lover-archetype",
+            "archetypal-possession",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "archetypal self",
+            "ego-archetypal self axis",
+            "quadrature",
+            "individuation",
+            "transcendent function",
+            "creative tension",
+            "inflation",
+            "complexes",
+            "shadow"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-03", "kwml-07"]
+          "related_lectures": [
+            "kwml-03",
+            "kwml-07"
+          ]
         },
         {
           "id": "kwml-03",
@@ -48,11 +91,31 @@
           "lecture_number": 2,
           "date_delivered": "1988-04-25",
           "duration_minutes": 60,
-          "topics": ["king-archetype", "warrior-archetype", "archetypal-possession", "shadow-work"],
-          "archetypes": ["king", "warrior"],
-          "key_concepts": ["sacred kingship", "infantile grandiosity", "shadow king", "shadow warrior", "archetypal inflation", "sacred space", "initiation"],
+          "topics": [
+            "king-archetype",
+            "warrior-archetype",
+            "archetypal-possession",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "king",
+            "warrior"
+          ],
+          "key_concepts": [
+            "sacred kingship",
+            "infantile grandiosity",
+            "shadow king",
+            "shadow warrior",
+            "archetypal inflation",
+            "sacred space",
+            "initiation"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-02", "kwml-04", "amp-02"]
+          "related_lectures": [
+            "kwml-02",
+            "kwml-04",
+            "amp-02"
+          ]
         },
         {
           "id": "kwml-04",
@@ -62,42 +125,77 @@
           "lecture_number": null,
           "date_delivered": "unknown",
           "duration_minutes": 100,
-          "topics": ["magician-archetype", "lover-archetype", "archetypal-possession"],
-          "archetypes": ["magician", "lover", "king", "warrior"],
-          "key_concepts": ["archetypal transference", "archetypal possession", "numinous experience", "containment", "ego-self axis", "narcissistic pathology"],
+          "topics": [
+            "magician-archetype",
+            "lover-archetype",
+            "archetypal-possession"
+          ],
+          "archetypes": [
+            "magician",
+            "lover",
+            "king",
+            "warrior"
+          ],
+          "key_concepts": [
+            "archetypal transference",
+            "archetypal possession",
+            "numinous experience",
+            "containment",
+            "ego-self axis",
+            "narcissistic pathology"
+          ],
           "key_quotes": [
             {
               "text": "These archetypes are aggressive. They're not passive, they're aggressive. They want you, they want all of you.",
               "timestamp": null,
               "context": "From the transcript's Key Quotes section",
-              "topics": ["magician-archetype", "lover-archetype"]
+              "topics": [
+                "magician-archetype",
+                "lover-archetype"
+              ]
             },
             {
               "text": "The numinous without containment destroys you.",
               "timestamp": null,
               "context": "From the transcript's Key Quotes section",
-              "topics": ["magician-archetype", "lover-archetype"]
+              "topics": [
+                "magician-archetype",
+                "lover-archetype"
+              ]
             },
             {
               "text": "You ought to be able to love very, very promiscuously without acting out all over the place.",
               "timestamp": null,
               "context": "From the transcript's Key Quotes section",
-              "topics": ["magician-archetype", "lover-archetype"]
+              "topics": [
+                "magician-archetype",
+                "lover-archetype"
+              ]
             },
             {
               "text": "If the lover is not constellated in the magus, the magus will be a shadow magus.",
               "timestamp": null,
               "context": "From the transcript's Key Quotes section",
-              "topics": ["magician-archetype", "lover-archetype"]
+              "topics": [
+                "magician-archetype",
+                "lover-archetype"
+              ]
             },
             {
               "text": "The development of the ego-self axis requires discipline.",
               "timestamp": null,
               "context": "From the transcript's Key Quotes section",
-              "topics": ["magician-archetype", "lover-archetype"]
+              "topics": [
+                "magician-archetype",
+                "lover-archetype"
+              ]
             }
           ],
-          "related_lectures": ["kwml-03", "amp-03", "amp-04"]
+          "related_lectures": [
+            "kwml-03",
+            "amp-03",
+            "amp-04"
+          ]
         },
         {
           "id": "kwml-05",
@@ -107,11 +205,30 @@
           "lecture_number": 3,
           "date_delivered": "1989",
           "duration_minutes": 90,
-          "topics": ["king-archetype", "masculine-maturity", "shadow-work", "lover-archetype"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["mythic biography", "hubris", "cosmos and chaos", "archetypal integration", "generativity", "shadow king"],
+          "topics": [
+            "king-archetype",
+            "masculine-maturity",
+            "shadow-work",
+            "lover-archetype"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "mythic biography",
+            "hubris",
+            "cosmos and chaos",
+            "archetypal integration",
+            "generativity",
+            "shadow king"
+          ],
           "key_quotes": [],
-          "related_lectures": ["amp-01"]
+          "related_lectures": [
+            "amp-01"
+          ]
         },
         {
           "id": "kwml-06",
@@ -121,9 +238,24 @@
           "lecture_number": null,
           "date_delivered": "1991",
           "duration_minutes": 102,
-          "topics": ["masculine-maturity", "initiation"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["grassroots masculine leadership", "men's councils", "post-tribal planetary initiation", "stewardship", "generativity", "Earth Knights"],
+          "topics": [
+            "masculine-maturity",
+            "initiation"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "grassroots masculine leadership",
+            "men's councils",
+            "post-tribal planetary initiation",
+            "stewardship",
+            "generativity",
+            "Earth Knights"
+          ],
           "key_quotes": [],
           "related_lectures": []
         },
@@ -135,11 +267,34 @@
           "lecture_number": 1,
           "date_delivered": "1999-05-22",
           "duration_minutes": 240,
-          "topics": ["king-archetype", "warrior-archetype", "magician-archetype", "lover-archetype", "archetypal-possession", "shadow-work"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["collective unconscious", "archetypal self", "compulsivity", "grandiose exhibitionistic self-organization", "structural lines of development", "regulation", "shadow of the healer"],
+          "topics": [
+            "king-archetype",
+            "warrior-archetype",
+            "magician-archetype",
+            "lover-archetype",
+            "archetypal-possession",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "collective unconscious",
+            "archetypal self",
+            "compulsivity",
+            "grandiose exhibitionistic self-organization",
+            "structural lines of development",
+            "regulation",
+            "shadow of the healer"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-02", "kwml-08"]
+          "related_lectures": [
+            "kwml-02",
+            "kwml-08"
+          ]
         },
         {
           "id": "kwml-08",
@@ -149,11 +304,28 @@
           "lecture_number": null,
           "date_delivered": "2000-02",
           "duration_minutes": 90,
-          "topics": ["archetypal-possession"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["grandiosity", "ego-self axis", "archetypal pressure", "sacrifice", "alchemy", "objective psyche"],
+          "topics": [
+            "archetypal-possession"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "grandiosity",
+            "ego-self axis",
+            "archetypal pressure",
+            "sacrifice",
+            "alchemy",
+            "objective psyche"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-07", "kwml-09"]
+          "related_lectures": [
+            "kwml-07",
+            "kwml-09"
+          ]
         },
         {
           "id": "kwml-09",
@@ -163,11 +335,96 @@
           "lecture_number": 3,
           "date_delivered": "circa 2007",
           "duration_minutes": 90,
-          "topics": ["archetypal-possession"],
-          "archetypes": ["king", "warrior", "magician", "lover"],
-          "key_concepts": ["ecstasy", "archetypal self", "system self (inner vessel)", "Great Other", "active imagination", "gratitude and humility", "panentheism"],
+          "topics": [
+            "archetypal-possession"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "ecstasy",
+            "archetypal self",
+            "system self (inner vessel)",
+            "Great Other",
+            "active imagination",
+            "gratitude and humility",
+            "panentheism"
+          ],
           "key_quotes": [],
-          "related_lectures": ["kwml-08"]
+          "related_lectures": [
+            "kwml-08"
+          ]
+        },
+        {
+          "id": "kwml-10",
+          "title": "Loving the Dragon: Understanding and Living the Ego-Archetypal Self Relationship",
+          "file": "transcripts/loving-the-dragon.md",
+          "series": "kwml",
+          "lecture_number": null,
+          "date_delivered": "2011",
+          "duration_minutes": 242,
+          "topics": [
+            "archetypal-possession",
+            "shadow-work",
+            "masculine-maturity"
+          ],
+          "archetypes": [
+            "king",
+            "warrior",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "ego-archetypal self axis",
+            "great self",
+            "dragon fire",
+            "system self",
+            "intense affects",
+            "archetypal pressure",
+            "twelve-step programs"
+          ],
+          "key_quotes": [
+            {
+              "text": "It is that which is your inner gyro for wholeness and balance.",
+              "timestamp": "00:02:12",
+              "context": "On the great self behind the transcendent function",
+              "topics": [
+                "archetypal-possession"
+              ]
+            },
+            {
+              "text": "because when you rage, you're frightened.",
+              "timestamp": "00:44:46",
+              "context": "Reading rage as fear and hurt",
+              "topics": [
+                "shadow-work"
+              ]
+            },
+            {
+              "text": "This is like the salamander in alchemy, which is an image of the dragon.",
+              "timestamp": "02:08:38",
+              "context": "Whether the system self can hold dragon fire",
+              "topics": [
+                "archetypal-possession"
+              ]
+            },
+            {
+              "text": "that have dragon bites all over them.",
+              "timestamp": "02:47:23",
+              "context": "Twelve-step programs as people who have wrestled with the dragon",
+              "topics": [
+                "archetypal-possession"
+              ]
+            }
+          ],
+          "related_lectures": [
+            "kwml-07",
+            "kwml-08",
+            "kwml-09"
+          ]
         }
       ]
     },
@@ -186,11 +443,27 @@
           "lecture_number": 2,
           "date_delivered": "1989",
           "duration_minutes": 90,
-          "topics": ["king-archetype", "masculine-maturity", "shadow-work"],
-          "archetypes": ["king"],
-          "key_concepts": ["generativity", "ordering", "blessing", "shadow king", "tyrant", "weakling"],
+          "topics": [
+            "king-archetype",
+            "masculine-maturity",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "king"
+          ],
+          "key_concepts": [
+            "generativity",
+            "ordering",
+            "blessing",
+            "shadow king",
+            "tyrant",
+            "weakling"
+          ],
           "key_quotes": [],
-          "related_lectures": ["amp-02", "kwml-05"]
+          "related_lectures": [
+            "amp-02",
+            "kwml-05"
+          ]
         },
         {
           "id": "amp-02",
@@ -199,11 +472,31 @@
           "series": "amp",
           "lecture_number": null,
           "date_delivered": "approx. 1989",
-          "topics": ["warrior-archetype", "shadow-work", "archetypal-possession"],
-          "archetypes": ["warrior"],
-          "key_concepts": ["objective psyche", "numinosity", "ego-archetype axis", "paranoia", "passive aggression", "sadism and masochism", "nihilism and cynicism", "sword symbolism"],
+          "topics": [
+            "warrior-archetype",
+            "shadow-work",
+            "archetypal-possession"
+          ],
+          "archetypes": [
+            "warrior"
+          ],
+          "key_concepts": [
+            "objective psyche",
+            "numinosity",
+            "ego-archetype axis",
+            "paranoia",
+            "passive aggression",
+            "sadism and masochism",
+            "nihilism and cynicism",
+            "sword symbolism"
+          ],
           "key_quotes": [],
-          "related_lectures": ["amp-01", "amp-03", "standalone-footage-01", "kwml-03"]
+          "related_lectures": [
+            "amp-01",
+            "amp-03",
+            "standalone-footage-01",
+            "kwml-03"
+          ]
         },
         {
           "id": "amp-03",
@@ -212,11 +505,26 @@
           "series": "amp",
           "lecture_number": null,
           "date_delivered": "1989",
-          "topics": ["magician-archetype", "initiation"],
-          "archetypes": ["magician"],
-          "key_concepts": ["quaternio", "initiator and guide", "denial and disenchantment", "initiation and transformation", "hermeneutics"],
+          "topics": [
+            "magician-archetype",
+            "initiation"
+          ],
+          "archetypes": [
+            "magician"
+          ],
+          "key_concepts": [
+            "quaternio",
+            "initiator and guide",
+            "denial and disenchantment",
+            "initiation and transformation",
+            "hermeneutics"
+          ],
           "key_quotes": [],
-          "related_lectures": ["amp-02", "amp-04", "kwml-04"]
+          "related_lectures": [
+            "amp-02",
+            "amp-04",
+            "kwml-04"
+          ]
         },
         {
           "id": "amp-04",
@@ -226,11 +534,27 @@
           "lecture_number": 3,
           "date_delivered": "1989",
           "duration_minutes": 90,
-          "topics": ["lover-archetype", "shadow-work"],
-          "archetypes": ["lover"],
-          "key_concepts": ["intimacy", "appreciative consciousness", "shamelessness", "addiction", "ritual", "shadow lover", "integration"],
+          "topics": [
+            "lover-archetype",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "lover"
+          ],
+          "key_concepts": [
+            "intimacy",
+            "appreciative consciousness",
+            "shamelessness",
+            "addiction",
+            "ritual",
+            "shadow lover",
+            "integration"
+          ],
           "key_quotes": [],
-          "related_lectures": ["amp-03", "kwml-04"]
+          "related_lectures": [
+            "amp-03",
+            "kwml-04"
+          ]
         }
       ]
     },
@@ -257,30 +581,61 @@
           "lecture_number": null,
           "date_delivered": "unknown",
           "duration_minutes": 41,
-          "topics": ["warrior-archetype", "initiation", "shadow-work"],
-          "archetypes": ["warrior", "king", "magician", "lover"],
-          "key_concepts": ["initiated warrior", "monster boy", "aggression vs assertiveness", "aversive self function", "adversarial self function", "efficacy self function", "rage vs anger", "price of nice", "lover-warrior axis", "royal-magician axis"],
+          "topics": [
+            "warrior-archetype",
+            "initiation",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "warrior",
+            "king",
+            "magician",
+            "lover"
+          ],
+          "key_concepts": [
+            "initiated warrior",
+            "monster boy",
+            "aggression vs assertiveness",
+            "aversive self function",
+            "adversarial self function",
+            "efficacy self function",
+            "rage vs anger",
+            "price of nice",
+            "lover-warrior axis",
+            "royal-magician axis"
+          ],
           "key_quotes": [
             {
               "text": "Without modulated, tuned, trained aggression, you will not be able to organise.",
               "timestamp": "00:04:18",
               "context": "Moore on why aggression must be developed rather than suppressed",
-              "topics": ["warrior-archetype"]
+              "topics": [
+                "warrior-archetype"
+              ]
             },
             {
               "text": "Anger will seek the right. It'll seek to correct things. And not destroy everything.",
               "timestamp": "00:19:55",
               "context": "Distinguishing anger from rage, which he calls unregulated warrior energy",
-              "topics": ["warrior-archetype", "shadow-work"]
+              "topics": [
+                "warrior-archetype",
+                "shadow-work"
+              ]
             },
             {
               "text": "Nice is not a term we apply to men. That is a term we apply to boys.",
               "timestamp": "00:33:14",
               "context": "The price of nice, from George Bach's Creative Aggression",
-              "topics": ["initiation", "warrior-archetype"]
+              "topics": [
+                "initiation",
+                "warrior-archetype"
+              ]
             }
           ],
-          "related_lectures": ["amp-02", "kwml-03"]
+          "related_lectures": [
+            "amp-02",
+            "kwml-03"
+          ]
         },
         {
           "id": "standalone-footage-02",
@@ -290,30 +645,58 @@
           "lecture_number": null,
           "date_delivered": "unknown",
           "duration_minutes": 32,
-          "topics": ["lover-archetype", "shadow-work"],
-          "archetypes": ["lover", "warrior"],
-          "key_concepts": ["lover line of development", "polyerotic", "delight", "appreciative consciousness", "empathy", "shadow lover", "histrionic personality", "numbness", "wound worship", "ultimate solvent"],
+          "topics": [
+            "lover-archetype",
+            "shadow-work"
+          ],
+          "archetypes": [
+            "lover",
+            "warrior"
+          ],
+          "key_concepts": [
+            "lover line of development",
+            "polyerotic",
+            "delight",
+            "appreciative consciousness",
+            "empathy",
+            "shadow lover",
+            "histrionic personality",
+            "numbness",
+            "wound worship",
+            "ultimate solvent"
+          ],
           "key_quotes": [
             {
               "text": "It doesn't have any wiring for shame.",
               "timestamp": "00:05:13",
               "context": "The healthy Lover archetype and shame",
-              "topics": ["lover-archetype"]
+              "topics": [
+                "lover-archetype"
+              ]
             },
             {
               "text": "The capacity to love at its deepest roots is the capacity to adore.",
               "timestamp": "00:19:21",
               "context": "The root of the capacity to love, before describing compulsive adoring",
-              "topics": ["lover-archetype"]
+              "topics": [
+                "lover-archetype"
+              ]
             },
             {
               "text": "The warrior in you knows about fidelity. It's the only system in the psyche that knows about fidelity.",
               "timestamp": "00:29:32",
               "context": "The Lover needs the Warrior",
-              "topics": ["lover-archetype", "warrior-archetype"]
+              "topics": [
+                "lover-archetype",
+                "warrior-archetype"
+              ]
             }
           ],
-          "related_lectures": ["amp-04", "standalone-footage-01", "kwml-04"]
+          "related_lectures": [
+            "amp-04",
+            "standalone-footage-01",
+            "kwml-04"
+          ]
         }
       ]
     }
@@ -321,90 +704,232 @@
   "topics_index": {
     "king-archetype": {
       "description": "The mature masculine energy of ordering, blessing, and generativity",
-      "lectures": ["kwml-01", "kwml-02", "kwml-03", "kwml-05", "kwml-07", "amp-01"],
-      "key_concepts": ["ordering", "blessing", "generativity", "shadow king", "tyrant", "weakling"]
+      "lectures": [
+        "kwml-01",
+        "kwml-02",
+        "kwml-03",
+        "kwml-05",
+        "kwml-07",
+        "amp-01"
+      ],
+      "key_concepts": [
+        "ordering",
+        "blessing",
+        "generativity",
+        "shadow king",
+        "tyrant",
+        "weakling"
+      ]
     },
     "warrior-archetype": {
       "description": "The mature masculine energy of discipline, courage, and action",
-      "lectures": ["kwml-02", "kwml-03", "kwml-07", "amp-02", "standalone-footage-01"],
-      "key_concepts": ["discipline", "courage", "boundaries", "shadow warrior", "sadist", "masochist"]
+      "lectures": [
+        "kwml-02",
+        "kwml-03",
+        "kwml-07",
+        "amp-02",
+        "standalone-footage-01"
+      ],
+      "key_concepts": [
+        "discipline",
+        "courage",
+        "boundaries",
+        "shadow warrior",
+        "sadist",
+        "masochist"
+      ]
     },
     "magician-archetype": {
       "description": "The mature masculine energy of awareness, wisdom, and transformation",
-      "lectures": ["kwml-02", "kwml-04", "kwml-07", "amp-03"],
-      "key_concepts": ["awareness", "wisdom", "detachment", "shadow magician", "manipulator", "denying innocent one"]
+      "lectures": [
+        "kwml-02",
+        "kwml-04",
+        "kwml-07",
+        "amp-03"
+      ],
+      "key_concepts": [
+        "awareness",
+        "wisdom",
+        "detachment",
+        "shadow magician",
+        "manipulator",
+        "denying innocent one"
+      ]
     },
     "lover-archetype": {
       "description": "The mature masculine energy of connection, passion, and appreciation",
-      "lectures": ["kwml-02", "kwml-04", "kwml-05", "kwml-07", "amp-04", "standalone-footage-02"],
-      "key_concepts": ["connection", "passion", "sensuality", "shadow lover", "addicted lover", "impotent lover"]
+      "lectures": [
+        "kwml-02",
+        "kwml-04",
+        "kwml-05",
+        "kwml-07",
+        "amp-04",
+        "standalone-footage-02"
+      ],
+      "key_concepts": [
+        "connection",
+        "passion",
+        "sensuality",
+        "shadow lover",
+        "addicted lover",
+        "impotent lover"
+      ]
     },
     "shadow-work": {
       "description": "Process of integrating unconscious and repressed archetypal energies",
-      "lectures": ["kwml-02", "kwml-03", "kwml-05", "kwml-07", "amp-01", "amp-02", "amp-04", "standalone-footage-01", "standalone-footage-02"],
-      "key_concepts": ["shadow integration", "projection", "possession", "inflation", "deflation"]
+      "lectures": [
+        "kwml-02",
+        "kwml-03",
+        "kwml-05",
+        "kwml-07",
+        "amp-01",
+        "amp-02",
+        "amp-04",
+        "standalone-footage-01",
+        "standalone-footage-02",
+        "kwml-10"
+      ],
+      "key_concepts": [
+        "shadow integration",
+        "projection",
+        "possession",
+        "inflation",
+        "deflation"
+      ]
     },
     "initiation": {
       "description": "Masculine rites of passage and developmental transitions",
-      "lectures": ["kwml-01", "kwml-06", "amp-03", "standalone-footage-01"],
-      "key_concepts": ["boy psychology", "man psychology", "initiation crisis", "elder blessing", "ritual"]
+      "lectures": [
+        "kwml-01",
+        "kwml-06",
+        "amp-03",
+        "standalone-footage-01"
+      ],
+      "key_concepts": [
+        "boy psychology",
+        "man psychology",
+        "initiation crisis",
+        "elder blessing",
+        "ritual"
+      ]
     },
     "archetypal-possession": {
       "description": "When archetypal energies overwhelm the ego",
-      "lectures": ["kwml-02", "kwml-03", "kwml-04", "kwml-07", "kwml-08", "kwml-09", "amp-02"],
-      "key_concepts": ["inflation", "identification", "unconscious possession", "ego strength"]
+      "lectures": [
+        "kwml-02",
+        "kwml-03",
+        "kwml-04",
+        "kwml-07",
+        "kwml-08",
+        "kwml-09",
+        "amp-02",
+        "kwml-10"
+      ],
+      "key_concepts": [
+        "inflation",
+        "identification",
+        "unconscious possession",
+        "ego strength"
+      ]
     },
     "masculine-maturity": {
       "description": "Development from boy psychology to mature masculine",
-      "lectures": ["kwml-01", "kwml-05", "kwml-06", "amp-01"],
-      "key_concepts": ["generativity", "stewardship", "responsibility", "blessing power"]
+      "lectures": [
+        "kwml-01",
+        "kwml-05",
+        "kwml-06",
+        "amp-01",
+        "kwml-10"
+      ],
+      "key_concepts": [
+        "generativity",
+        "stewardship",
+        "responsibility",
+        "blessing power"
+      ]
     }
   },
   "concepts_index": {
     "ordering": {
       "archetype": "king",
       "definition": "The King's capacity to bring structure, stability, and right relationship to chaos",
-      "related_concepts": ["generativity", "blessing", "centeredness"]
+      "related_concepts": [
+        "generativity",
+        "blessing",
+        "centeredness"
+      ]
     },
     "blessing": {
       "archetype": "king",
       "definition": "The King's power to affirm, empower, and call forth potential in others",
-      "related_concepts": ["generativity", "mirroring", "affirmation"]
+      "related_concepts": [
+        "generativity",
+        "mirroring",
+        "affirmation"
+      ]
     },
     "generativity": {
       "archetype": "king",
       "definition": "The creative, life-giving capacity to nurture and bring forth growth",
-      "related_concepts": ["ordering", "blessing", "fertility"]
+      "related_concepts": [
+        "ordering",
+        "blessing",
+        "fertility"
+      ]
     },
     "discipline": {
       "archetype": "warrior",
       "definition": "The Warrior's capacity for focused commitment and consistent action",
-      "related_concepts": ["training", "mastery", "dedication"]
+      "related_concepts": [
+        "training",
+        "mastery",
+        "dedication"
+      ]
     },
     "boundaries": {
       "archetype": "warrior",
       "definition": "The Warrior's ability to define, defend, and maintain appropriate limits",
-      "related_concepts": ["protection", "containment", "sacred space"]
+      "related_concepts": [
+        "protection",
+        "containment",
+        "sacred space"
+      ]
     },
     "awareness": {
       "archetype": "magician",
       "definition": "The Magician's capacity for clear perception and conscious knowing",
-      "related_concepts": ["detachment", "observation", "insight"]
+      "related_concepts": [
+        "detachment",
+        "observation",
+        "insight"
+      ]
     },
     "transformation": {
       "archetype": "magician",
       "definition": "The Magician's power to transmute one form of energy into another",
-      "related_concepts": ["alchemy", "ritual", "technology"]
+      "related_concepts": [
+        "alchemy",
+        "ritual",
+        "technology"
+      ]
     },
     "connection": {
       "archetype": "lover",
       "definition": "The Lover's capacity for authentic relationship and felt experience",
-      "related_concepts": ["embodiment", "sensuality", "presence"]
+      "related_concepts": [
+        "embodiment",
+        "sensuality",
+        "presence"
+      ]
     },
     "passion": {
       "archetype": "lover",
       "definition": "The Lover's full engagement with life, purpose, and meaning",
-      "related_concepts": ["enthusiasm", "commitment", "aliveness"]
+      "related_concepts": [
+        "enthusiasm",
+        "commitment",
+        "aliveness"
+      ]
     }
   },
   "lecture_template": {
@@ -415,17 +940,33 @@
     "lecture_number": 1,
     "date_delivered": "YYYY-MM-DD",
     "duration_minutes": 90,
-    "topics": ["topic1", "topic2"],
-    "archetypes": ["king", "warrior", "magician", "lover"],
-    "key_concepts": ["concept1", "concept2"],
+    "topics": [
+      "topic1",
+      "topic2"
+    ],
+    "archetypes": [
+      "king",
+      "warrior",
+      "magician",
+      "lover"
+    ],
+    "key_concepts": [
+      "concept1",
+      "concept2"
+    ],
     "key_quotes": [
       {
         "text": "Quote text here",
         "timestamp": "00:15:30",
         "context": "Brief context about what Moore was discussing",
-        "topics": ["related-topic"]
+        "topics": [
+          "related-topic"
+        ]
       }
     ],
-    "related_lectures": ["series-##", "series-##"]
+    "related_lectures": [
+      "series-##",
+      "series-##"
+    ]
   }
 }
