@@ -15,7 +15,7 @@ The King archetype represents leadership, responsibility, order, and the power t
 ---
 
 **Core Areas of Development:**  
-Responsibility, Power, Ordering, Provision, Blessing, Inclusive Caring, Centering and Calmness
+Responsibility, Power, Ordering and Provision, Centering and Calmness, Inclusive Caring, Blessing
 
 ---
 
@@ -126,7 +126,7 @@ Practical wisdom enables sound judgment and effective leadership. It grows throu
 
 ## Aim 8: Develop the virtue of order
 
-**Development Areas:** Ordering, Provision
+**Development Areas:** Ordering and Provision
 
 Order brings stability and fairness to your life and community. Cultivating this virtue helps you create systems and structures that support growth and well-being.
 
@@ -173,7 +173,7 @@ Clarifying your core values grounds your leadership and decision-making in authe
 
 ## Aim 11: Find a mentor
 
-**Development Areas:** Responsibility, Power, Ordering, Provision, Inclusive Caring
+**Development Areas:** Responsibility, Power, Ordering and Provision, Inclusive Caring
 
 A mentor provides guidance, wisdom, and support on your journey to embody the King archetype fully.
 

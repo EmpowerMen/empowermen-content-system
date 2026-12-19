@@ -15,13 +15,13 @@ The Magician archetype embodies knowledge, wisdom, transformation, and healing. 
 ---
 
 **Core Areas of Development:**  
-Knowledge, Wisdom, Transformation, Healing, Contemplation, Creativity
+Knowledge, Wisdom, Transformation, Healing, Contemplation, Mindfulness
 
 ---
 
 ## Aim 1: Increase self-awareness through shadow exploration
 
-**Development Areas:** Transformation, Healing
+**Development Areas:** Mindfulness, Transformation, Healing
 
 Shadow work is foundational for the Magician, helping to uncover unconscious patterns and integrate hidden aspects of the self. This deepens self-awareness and supports transformation.
 
@@ -35,7 +35,7 @@ Shadow work is foundational for the Magician, helping to uncover unconscious pat
 
 ## Aim 2: Create sacred space for reflection and ritual
 
-**Development Areas:** Contemplation, Wisdom
+**Development Areas:** Mindfulness, Contemplation, Wisdom
 
 Establishing sacred space and time for contemplation nurtures inner wisdom and supports transformative practices.
 
@@ -65,7 +65,7 @@ Affirmations reinforce positive change by focusing intention and commitment on d
 
 ## Aim 4: Meditate to calm and transform
 
-**Development Areas:** Contemplation, Healing
+**Development Areas:** Mindfulness, Contemplation, Healing
 
 Meditation allows you to quiet external noise, connect with your inner self, and foster healing and transformation.
 
@@ -96,7 +96,7 @@ Rites of passage symbolize important transitions and support the journey toward 
 
 ## Aim 6: Build or join a sangha (community)
 
-**Development Areas:** Community, Healing
+**Development Areas:** Healing, Wisdom
 
 A sangha is a supportive community of like-minded individuals fostering growth and accountability.
 
@@ -125,7 +125,7 @@ Mentors provide guidance, wisdom, and support to accelerate personal growth and 
 
 ## Aim 8: Become a mentor
 
-**Development Areas:** Power, Inclusive Caring
+**Development Areas:** Wisdom, Healing
 
 Sharing your knowledge and experience empowers others and fulfills the Magician’s role as a guide.
 
@@ -139,7 +139,7 @@ Sharing your knowledge and experience empowers others and fulfills the Magician�
 
 ## Aim 9: Commit to lifelong learning
 
-**Development Areas:** Knowledge, Creativity
+**Development Areas:** Knowledge, Transformation
 
 A lifelong learner remains open to new ideas and continually expands their understanding and skills.
 
@@ -154,7 +154,7 @@ A lifelong learner remains open to new ideas and continually expands their under
 
 ## Aim 10: Create more than you consume
 
-**Development Areas:** Creativity, Transformation
+**Development Areas:** Knowledge, Transformation
 
 Creation builds character, refines sensibilities, and provides lasting satisfaction beyond consumption.
 
@@ -169,7 +169,7 @@ Creation builds character, refines sensibilities, and provides lasting satisfact
 
 ## Aim 11: Practice craftsmanship
 
-**Development Areas:** Healing, Creativity
+**Development Areas:** Healing, Transformation
 
 Working with your hands reconnects you to the physical world and supports healing and transformation.
 
@@ -183,7 +183,7 @@ Working with your hands reconnects you to the physical world and supports healin
 
 ## Aim 12: Ask great questions about meaning and vocation
 
-**Development Areas:** Wisdom, Contemplation
+**Development Areas:** Mindfulness, Wisdom, Contemplation
 
 Exploring deep life questions helps uncover your soul’s purpose and direction.
 
