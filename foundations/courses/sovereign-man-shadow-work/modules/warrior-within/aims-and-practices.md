@@ -15,13 +15,13 @@ The Warrior archetype embodies strength, courage, discipline, and focused action
 ---
 
 **Core Areas of Development:**  
-Strength, Aggression, Focus and Discipline, Boundary Formation, Protection, Service
+Fortitude, Aggression, Focus and Discipline, Boundary Formation, Protection, Service
 
 ---
 
 ## Aim 1: Embrace minimalism
 
-**Development Areas:** Focus, Discipline
+**Development Areas:** Focus and Discipline
 
 Adopting a minimalist attitude simplifies life by reducing distractions and focusing on what truly matters. This cultivates clarity, discipline, and purposeful action.
 
@@ -37,7 +37,7 @@ Adopting a minimalist attitude simplifies life by reducing distractions and focu
 
 ## Aim 2: Be decisive
 
-**Development Areas:** Focus, Discipline, Aggression, Boundary Formation
+**Development Areas:** Focus and Discipline, Aggression, Boundary Formation
 
 Decisiveness builds confidence and assertiveness, enabling you to take clear action and establish healthy boundaries.
 
@@ -52,7 +52,7 @@ Decisiveness builds confidence and assertiveness, enabling you to take clear act
 
 ## Aim 3: Compete fearlessly
 
-**Development Areas:** Strength, Aggression, Focus, Discipline
+**Development Areas:** Fortitude, Aggression, Focus and Discipline
 
 Fearless competition fosters resilience, assertiveness, and the ability to overcome obstacles with determination.
 
@@ -67,7 +67,7 @@ Fearless competition fosters resilience, assertiveness, and the ability to overc
 
 ## Aim 4: Face your fears
 
-**Development Areas:** Courage, Resilience, Boundary Formation
+**Development Areas:** Fortitude, Boundary Formation
 
 Confronting fears expands personal boundaries, builds courage, and empowers you to protect your values.
 
@@ -97,7 +97,7 @@ Setting clear boundaries asserts your values and protects your personal space an
 
 ## Aim 6: Discover your loyalty
 
-**Development Areas:** Boundary Formation
+**Development Areas:** Boundary Formation, Service
 
 Understanding who and what you are loyal to helps define your boundaries and personal integrity.
 
@@ -127,7 +127,7 @@ Clarifying your core values establishes a foundation for your boundaries and act
 
 ## Aim 8: Set goals and purpose
 
-**Development Areas:** Focus, Discipline
+**Development Areas:** Focus and Discipline
 
 Clear goals and a sense of purpose channel your energy and sustain motivation.
 
@@ -143,7 +143,7 @@ Clear goals and a sense of purpose channel your energy and sustain motivation.
 
 ## Aim 9: Cultivate discipline and routine
 
-**Development Areas:** Focus, Discipline
+**Development Areas:** Focus and Discipline
 
 Discipline and routine build mental strength and support consistent progress.
 
@@ -159,7 +159,7 @@ Discipline and routine build mental strength and support consistent progress.
 
 ## Aim 10: Build mental resilience
 
-**Development Areas:** Focus, Discipline
+**Development Areas:** Fortitude, Focus and Discipline
 
 Mental resilience enables perseverance through challenges and setbacks.
 
@@ -174,7 +174,7 @@ Mental resilience enables perseverance through challenges and setbacks.
 
 ## Aim 11: Engage in physical discipline
 
-**Development Areas:** Strength, Focus, Discipline
+**Development Areas:** Fortitude, Focus and Discipline
 
 Physical discipline strengthens body and mind, fostering courage and determination.
 
@@ -203,7 +203,7 @@ Channeling anger constructively develops assertiveness and boundary protection.
 
 ## Aim 13: Channel physical energy appropriately
 
-**Development Areas:** Strength, Aggression
+**Development Areas:** Fortitude, Aggression
 
 Productive use of physical energy supports assertiveness and goal achievement.
 
@@ -219,7 +219,7 @@ Productive use of physical energy supports assertiveness and goal achievement.
 
 ## Aim 14: Take personal responsibility
 
-**Development Areas:** Strength, Resilience
+**Development Areas:** Fortitude
 
 Owning your actions and choices cultivates courage and inner strength.
 
@@ -233,7 +233,7 @@ Owning your actions and choices cultivates courage and inner strength.
 
 ## Aim 15: Embody integrity and authenticity
 
-**Development Areas:** Focus, Discipline
+**Development Areas:** Focus and Discipline, Boundary Formation
 
 Living authentically aligns your actions with your values and builds trust.
 
@@ -247,7 +247,7 @@ Living authentically aligns your actions with your values and builds trust.
 
 ## Aim 16: Seek support from like-minded individuals
 
-**Development Areas:** Service, Community
+**Development Areas:** Service
 
 Connecting with others fosters shared growth, encouragement, and collaboration.
 
